@@ -2,7 +2,7 @@ For those preparing for the SC-900 Microsoft Security, Compliance, and Identity 
 
 With the SC-900 PDF dumps provided by Edumpscollection, you will receive everything you need to confidently approach the Microsoft Security, Compliance, and Identity Fundamentals exam. These dumps cover all the essential topics, ensuring that you’re well-prepared for any challenge the exam might present.
 
-![https://edumpscollection.com/sc-900-dumps/](https://photos.google.com/photo/AF1QipPRB0iFWaR3X7fw0gk-R7oWeIBrSaLKgYRosra_)
+![https://edumpscollection.com/sc-900-dumps/](https://photos.app.goo.gl/F7BH13NWB5f18ggc8)
 
 ## Choose Authentic and High-Rated SC-900 Certification Dumps
 
@@ -16,7 +16,7 @@ The SC-900 exam dumps from Edumpscollection are continuously updated to ensure y
 
 These updates are important to keep you ahead of the curve, allowing you to feel confident in your ability to tackle the SC-900 exam. With the best preparation materials available, you'll have everything you need to successfully complete the exam.
 
-![https://edumpscollection.com/sc-900-dumps/](https://photos.google.com/photo/AF1QipPfn0v1pfcPQREoDZj-gSJ8lLdElbUQOKYjTfw7)
+![https://edumpscollection.com/sc-900-dumps/](https://photos.app.goo.gl/9CtkNZqCo9BJ5FD16)
 
 ## SC-900 PDF Dumps - Pass Your Exam on the First Attempt
 
